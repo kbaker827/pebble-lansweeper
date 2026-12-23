@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" alt="Lansweeper Tickets logo" width="160"></p>
+
 # Lansweeper Tickets (Pebble Time 2)
 
 <a href="https://www.buymeacoffee.com/goofoo" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="41" width="174"></a>
