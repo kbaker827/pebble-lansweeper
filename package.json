@@ -1,0 +1,49 @@
+{
+  "name": "pebble-lansweeper",
+  "author": "Kyle",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "pebble-clay": "^1.0.4"
+  },
+  "pebble": {
+    "displayName": "Lansweeper Tickets",
+    "uuid": "54de302d-0072-4508-9f2e-7556495b1b87",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "capabilities": [
+      "configurable"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "CMD",
+      "READY",
+      "TICKET_ID",
+      "TITLE",
+      "SUBTITLE",
+      "INDEX",
+      "COUNT",
+      "ERROR",
+      "DETAIL",
+      "DEMO"
+    ],
+    "resources": {
+      "media": []
+    },
+    "usesPermissions": [
+      {
+        "name": "Internet",
+        "reason": "To read help desk tickets from the Lansweeper server you set in settings",
+        "required": true
+      }
+    ]
+  }
+}
