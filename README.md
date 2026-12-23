@@ -1,6 +1,12 @@
 # Lansweeper Tickets (Pebble Time 2)
 
-Read-only watchapp for Lansweeper Classic help desk tickets. Target: Pebble Time 2 (`emery`).
+<a href="https://www.buymeacoffee.com/goofoo" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
+A Pebble Time 2 watchapp for **Lansweeper help desk tickets**. It shows your open tickets
+(and optionally unassigned ones) on your wrist, with full ticket detail and recent notes.
+v1 is **read-only**: it never changes anything on the server.
+
+Target platform: Pebble Time 2 (`emery`). Works with the Lansweeper Classic help desk API.
 
 - `src/c/main.c`: watch UI (ticket list, ticket detail, refresh, empty and error states)
 - `src/pkjs/index.js`: phone side. Reads settings, sends data to the watch over AppMessage.
@@ -20,17 +26,20 @@ pebble build            # -> build/pebble-lansweeper.pbw
 
 ## Install
 
-1. Copy `build/pebble-lansweeper.pbw` to the phone (AirDrop, email, cloud drive, etc.).
+1. Build the `.pbw` (see above) or download it from a release. Copy `pebble-lansweeper.pbw` to the phone (AirDrop, email, cloud drive, etc.).
 2. Open it with the Pebble app. Android: "Open with -> Pebble". iOS: share sheet -> Pebble.
    Alternatively, with the phone's developer connection on: `pebble install --phone <phone-ip>`.
 3. When asked, allow the app's **Internet** permission. The first request to your server may
    also prompt you to allow that domain in the Pebble app.
 4. In the Pebble app, open **Lansweeper Tickets -> Settings** and enter:
-   - **API URL**: e.g. `https://<server>:82/api.aspx`. The web console address or the
+   - **API URL**: e.g. `https://your-lansweeper-server/api.aspx` (add the port if your
+     console uses one, e.g. `https://your-lansweeper-server:82/api.aspx`). The web console address or the
      `.../configuration/Api/HelpdeskApi.aspx` page also work; they are converted to `/api.aspx`.
    - **API key**: from Configuration -> Ticket API in the web console
    - **Your agent ID** (optional): shows tickets assigned to you. If blank, all open tickets are listed.
    - **Also show unassigned open tickets** (default on), **Open state name** (default `Open`)
+   - **Demo mode**: shows built-in sample tickets without contacting any server. Useful for
+     trying the app before you have an API key, or off the work network.
 5. Save. The watch refreshes.
 
 ## Use
